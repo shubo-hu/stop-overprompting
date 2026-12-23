@@ -59,9 +59,7 @@ Download this repository, zip the folder `skills/stop-overprompting`, and upload
 npx skills add shubo-hu/stop-overprompting
 ```
 
-It lets you pick your tool. This command and the Antigravity one use Vercel's [skills](https://github.com/vercel-labs/skills) installer, which needs Node.js. You can also copy `skills/stop-overprompting` by hand.
-
-The folder follows the open [Agent Skills](https://agentskills.io/specification) format, so tools that support it should be able to read it. I have only used it with Claude.
+It lets you pick your tool. This command and the Antigravity one use Vercel's [skills](https://github.com/vercel-labs/skills) installer, which needs Node.js. You can also copy the folder `skills/stop-overprompting` yourself: it follows the open [Agent Skills](https://agentskills.io/specification) format. I have only used it with Claude.
 
 ## Making it yours
 

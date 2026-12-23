@@ -1,7 +1,7 @@
 {
   "name": "stop-overprompting",
   "displayName": "Stop Overprompting",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A skill that stops your agent writing 2025-style prompts for today's models.",
   "author": {
     "name": "Shubo Hu",

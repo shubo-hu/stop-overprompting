@@ -63,9 +63,7 @@ npx skills add shubo-hu/stop-overprompting -g -a antigravity
 npx skills add shubo-hu/stop-overprompting
 ```
 
-装的时候可以选你用的工具。这条和 Antigravity 那条用的都是 Vercel 的 [skills](https://github.com/vercel-labs/skills) 安装器，需要先有 Node.js。也可以自己复制 `skills/stop-overprompting` 文件夹。
-
-文件夹遵循开放的 [Agent Skills](https://agentskills.io/specification) 格式，支持这个格式的工具应该都能读取。我自己只在 Claude 里用过。
+装的时候可以选你用的工具。这条和 Antigravity 那条用的都是 Vercel 的 [skills](https://github.com/vercel-labs/skills) 安装器，需要先有 Node.js。也可以自己复制 `skills/stop-overprompting` 文件夹，它遵循开放的 [Agent Skills](https://agentskills.io/specification) 格式。我自己只在 Claude 里用过。
 
 ## 改成适合你的样子
 

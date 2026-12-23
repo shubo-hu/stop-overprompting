@@ -4,7 +4,7 @@ description: "Write or revise any text that another model, or a later session, w
 license: MIT
 metadata:
   author: shubo-hu
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Writing prompts for other models
