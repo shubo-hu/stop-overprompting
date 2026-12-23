@@ -22,7 +22,7 @@ Agents often write prompts like it's 2025 because of training data cutoff. Promp
 
 Notes on particular models are dated and will go stale, so they live in [model-notes.md](skills/stop-overprompting/references/model-notes.md), with links to the vendors' own guides.
 
-**How it differs from the official one:** Claude Code's own [`/doctor prompt-audit`](https://github.com/anthropics/skills/blob/main/skills/claude-api/shared/prompt-audit.md) checks the prompts you already have. This one is for writing new ones. It is also less restrictive, with fewer don'ts and musts.
+**How it differs from the official one:** Claude Code's own [`/doctor prompt-audit`](https://github.com/anthropics/skills/blob/main/skills/claude-api/shared/prompt-audit.md) checks the prompts you already have. This one is for writing new ones. It is also less restrictive, with fewer DON'Ts and MUSTs.
 
 The examples are made up to show the idea.
 
