@@ -15,11 +15,11 @@ What your agent writes:
 >
 > IMPORTANT: NEVER skip a step. ALWAYS output a table.
 
-What it should write instead:
+What you want it to write:
 
 > This change touches the login page and goes live tonight. It's hard to roll back, so I want to know if anything in it could lock users out or lose data. Look wherever you think matters, and tell me what you couldn't check.
 
-Agents often write prompts like it's 2025 because of training data cutoff. Prompts for GPT-4.1 no longer suit today's models. Tell them why the job matters, and leave the how to them.
+Agents often write prompts like it's 2025 because of training data cutoff. Prompts for GPT-4o no longer suit today's models. Tell them why the job matters, and leave the how to them.
 
 Notes on particular models are dated and will go stale, so they live in [model-notes.md](skills/stop-overprompting/references/model-notes.md), with links to the vendors' own guides.
 
