@@ -1,0 +1,13 @@
+{
+  "name": "stop-overprompting",
+  "displayName": "Stop Overprompting",
+  "version": "0.1.0",
+  "description": "A skill that stops your agent writing 2025-style prompts for today's models.",
+  "author": {
+    "name": "Shubo Hu",
+    "url": "https://github.com/shubo-hu"
+  },
+  "homepage": "https://github.com/shubo-hu/stop-overprompting",
+  "repository": "https://github.com/shubo-hu/stop-overprompting",
+  "license": "MIT"
+}

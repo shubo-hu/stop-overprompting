@@ -1,0 +1,14 @@
+{
+  "name": "stop-overprompting",
+  "description": "A skill that stops your agent writing 2025-style prompts for today's models.",
+  "owner": {
+    "name": "Shubo Hu"
+  },
+  "plugins": [
+    {
+      "name": "stop-overprompting",
+      "source": "./",
+      "description": "A skill that stops your agent writing 2025-style prompts for today's models."
+    }
+  ]
+}
