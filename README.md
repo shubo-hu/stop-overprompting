@@ -11,6 +11,7 @@ What your agent writes:
 > 1. Read every file.
 > 2. List all issues.
 > 3. Rate each one from 1 to 10.
+> 4. NEVER answer without reading files first.
 >
 > IMPORTANT: NEVER skip a step. ALWAYS output a table.
 
